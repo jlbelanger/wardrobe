@@ -1,21 +1,21 @@
-@import url('utilities/variables');
-@import url('utilities/fonts');
-@import url('~normalize.css/normalize');
-@import url('layout/typography');
-@import url('layout/main');
-@import url('layout/header');
-@import url('layout/content');
-@import url('layout/footer');
-@import url('components/animation');
-@import url('components/button');
-@import url('components/carousel');
-@import url('components/carousel-controls');
-@import url('components/error');
-@import url('components/focus');
-@import url('components/hangers');
-@import url('components/mismatch');
-@import url('components/noscript');
-@import url('utilities/print');
+@import url('utilities/variables.css');
+@import url('utilities/fonts.css');
+@import url('~normalize.css/normalize.css');
+@import url('layout/typography.css');
+@import url('layout/main.css');
+@import url('layout/header.css');
+@import url('layout/content.css');
+@import url('layout/footer.css');
+@import url('components/animation.css');
+@import url('components/button.css');
+@import url('components/carousel.css');
+@import url('components/carousel-controls.css');
+@import url('components/error.css');
+@import url('components/focus.css');
+@import url('components/hangers.css');
+@import url('components/mismatch.css');
+@import url('components/noscript.css');
+@import url('utilities/print.css');
 
 #more,
 #github,
